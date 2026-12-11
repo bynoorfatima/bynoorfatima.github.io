@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noor Fatima | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #111315;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #303338;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #cccccc;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 12%;
+}
+
+.hero p {
+    color: #a0a5aa;
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 68px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.accent {
+    color: #a9b4c0;
+}
+
+.tag {
+    color: #a9b4c0;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 11px 24px;
+    border: 1px solid #a9b4c0;
+    color: white;
+    text-decoration: none;
+    width: fit-content;
+}
+
+.button:hover {
+    background: #a9b4c0;
+    color: #111315;
+}
+
+section {
+    padding: 65px 12%;
+    border-top: 1px solid #303338;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+section p {
+    color: #b8bdc2;
+    max-width: 750px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.skills span {
+    border: 1px solid #41464c;
+    padding: 8px 17px;
+    color: #d1d5da;
+}
+
+.project {
+    border: 1px solid #41464c;
+    padding: 22px;
+    margin-top: 18px;
+    max-width: 650px;
+}
+
+.project h3 {
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #92979d;
+    border-top: 1px solid #303338;
+    font-size: 13px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 65px 8%;
+    }
+
+    section {
+        padding: 50px 8%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NF.</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <span class="tag">Welcome to my portfolio</span>
+    <h1>Hello, I'm<br><span class="accent">Noor Fatima.</span></h1>
+    <p>Artificial Intelligence Student | Aspiring Tech Professional</p>
+    <p>Exploring technology, developing new skills and turning ideas into meaningful projects.</p>
+    <a href="#about" class="button">Explore My Portfolio</a>
+</div>
+
+<section id="about">
+    <h2>About Me.</h2>
+    <p>
+        I am a Bachelor of Science in Artificial Intelligence student
+        with an interest in technology, programming and continuous learning.
+        I enjoy exploring new concepts, solving problems and developing
+        my technical abilities through academic projects and practical work.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education.</h2>
+    <div class="project">
+        <h3>BS Artificial Intelligence</h3>
+        <p>University of Engineering and Technology (UET), Lahore</p>
+        <p>Undergraduate Student</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills.</h2>
+    <p>Some of the skills I am currently developing:</p>
+    <div class="skills">
+        <span>C++ Programming</span>
+        <span>HTML/CSS</span>
+         <span>Basic web development</span>
+        <span>Problem Solving</span>
+        <span>Communication</span>
+        <span>Teamwork</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects.</h2>
+    <div class="project">
+        <h3>Online auction and bidding system</h3>
+        <p>
+            An academic C++ project focused auction and bidding system
+              through basic programming and OOP concepts.
+        </p>
+        <p><br>Technology: C++</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Get In Touch.</h2>
+    <p>I am always interested in learning, collaborating and exploring new opportunities.</p>
+    <p>Email available on request</p>
+</section>
+
+<footer>
+    © 2026 Noor Fatima | Personal E-Portfolio
+</footer>
+
+</body>
+</html>
