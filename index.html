@@ -2,234 +2,239 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Noor Fatima | Personal Portfolio</title>
-<meta name="description" content="The academic and creative portfolio of Noor Fatima, an Artificial Intelligence student at UET Lahore.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Noor Fatima's personal e-portfolio">
+  <title>Noor Fatima | Portfolio</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<style>
-:root {
-  --bg: #090d16;
-  --panel: #111827;
-  --blue: #60a5fa;
-  --text: #f1f5f9;
-  --muted: #a1aebe;
-  --border: #263449;
-}
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-body {
-  font-family: 'Inter', sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.7;
-}
-a {
-  color: inherit;
-  text-decoration: none;
-}
-.container {
-  width: min(1100px, 90%);
-  margin: auto;
-}
-header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: rgba(9,13,22,.95);
-  border-bottom: 1px solid var(--border);
-  backdrop-filter: blur(12px);
-}
-nav {
-  min-height: 72px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
-.logo {
-  font-size: 23px;
-  font-weight: 800;
-  color: var(--blue);
-}
-.nav-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-}
-.nav-links a {
-  color: var(--muted);
-  font-size: 13px;
-  transition: .2s;
-}
-.nav-links a:hover {
-  color: var(--blue);
-}
-section {
-  padding: 85px 0;
-  scroll-margin-top: 75px;
-}
-.hero {
-  min-height: 590px;
-  display: flex;
-  align-items: center;
-  background: radial-gradient(ellipse at 85% 35%, #173052 0%, transparent 45%);
-}
-.eyebrow {
-  color: var(--blue);
-  font-weight: 700;
-  letter-spacing: 2px;
-  font-size: 12px;
-}
-h1 {
-  font-size: clamp(42px, 7vw, 76px);
-  line-height: 1.12;
-  margin: 18px 0;
-}
-h1 span, .accent {
-  color: var(--blue);
-}
-.hero p {
-  max-width: 650px;
-  color: var(--muted);
-  font-size: 17px;
-}
-.btn {
-  display: inline-block;
-  margin-top: 28px;
-  padding: 12px 23px;
-  background: var(--blue);
-  color: #08111e;
-  border-radius: 7px;
-  font-weight: 700;
-  transition: .2s;
-}
-.btn:hover {
-  transform: translateY(-3px);
-  background: #93c5fd;
-}
-.section-title {
-  font-size: 32px;
-  margin: 10px 0;
-}
-.section-intro {
-  color: var(--muted);
-  max-width: 700px;
-  margin-bottom: 35px;
-}
-.card {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 13px;
-  padding: 25px;
-  transition: .25s;
-}
-.card:hover {
-  border-color: var(--blue);
-  transform: translateY(-3px);
-}
-.card h3 {
-  margin-bottom: 10px;
-}
-.card p {
-  color: var(--muted);
-  font-size: 14px;
-}
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-.education-item {
-  border-left: 2px solid var(--blue);
-  padding: 5px 0 22px 22px;
-  margin-left: 8px;
-}
-.education-item p {
-  color: var(--muted);
-}
-.skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-.skill {
-  background: #17263a;
-  border: 1px solid var(--border);
-  padding: 11px 17px;
-  border-radius: 8px;
-  color: #dbeafe;
-  font-size: 13px;
-}
-.skill-group {
-  margin-bottom: 30px;
-}
-.skill-group:last-child {
-  margin-bottom: 0;
-}
-.skill-group h3 {
-  color: var(--blue);
-  margin-bottom: 14px;
-  font-size: 18px;
-}
-.tag {
-  display: inline-block;
-  background: #1b3049;
-  color: #93c5fd;
-  border-radius: 20px;
-  padding: 5px 12px;
-  margin: 12px 5px 0 0;
-  font-size: 12px;
-}
-.journey-number {
-  color: var(--blue);
-  font-size: 25px;
-  font-weight: 800;
-  margin-bottom: 8px;
-}
-.contact-card {
-  text-align: center;
-}
-footer {
-  text-align: center;
-  padding: 25px;
-  border-top: 1px solid var(--border);
-  color: var(--muted);
-  font-size: 13px;
-}
-@media(max-width:700px) {
-  nav {
-    padding: 15px 0;
-    align-items: flex-start;
-    flex-direction: column;
-  }
-  .nav-links {
-    gap: 12px;
-  }
-  .grid {
-    grid-template-columns: 1fr;
-  }
-  section {
-    padding: 65px 0;
-  }
-  .hero {
-    min-height: 500px;
-  }
-}
-</style>
+  <style>
+    :root {
+      --bg: #090d16;
+      --panel: #111827;
+      --blue: #60a5fa;
+      --text: #f1f5f9;
+      --muted: #a1aebe;
+      --border: #263449;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(9, 13, 22, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      max-width: 1100px;
+      margin: auto;
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: 800;
+      color: var(--blue);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 85px 24px;
+      scroll-margin-top: 65px;
+    }
+
+    .hero {
+      min-height: 540px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .eyebrow {
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(42px, 8vw, 70px);
+      line-height: 1.12;
+      margin: 18px 0;
+    }
+
+    h1 span {
+      color: var(--blue);
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 30px;
+      max-width: 650px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 25px;
+      transition: 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--blue);
+    }
+
+    .card h3 {
+      color: var(--blue);
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card ul {
+      padding-left: 18px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      color: var(--blue);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 4px 10px;
+      margin-top: 13px;
+    }
+
+    .timeline {
+      border-left: 2px solid var(--border);
+      padding-left: 25px;
+    }
+
+    .timeline-item {
+      margin-bottom: 28px;
+    }
+
+    .timeline-item h3 {
+      color: var(--blue);
+      font-size: 17px;
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 35px;
+      border-radius: 16px;
+      text-align: center;
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 650px) {
+      nav {
+        flex-direction: column;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 13px;
+      }
+
+      section {
+        padding: 65px 20px;
+      }
+
+      .hero {
+        min-height: 460px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <div class="container">
+  <header>
     <nav>
       <a href="#home" class="logo">NF.</a>
       <div class="nav-links">
@@ -242,240 +247,175 @@ footer {
         <a href="#contact">Contact</a>
       </div>
     </nav>
-  </div>
-</header>
+  </header>
 
-<main>
-
-<!-- HOME -->
-<section class="hero" id="home">
-  <div class="container">
-    <div class="eyebrow">WELCOME TO MY PORTFOLIO</div>
-    <h1>Hello, I'm<br><span>Noor Fatima.</span></h1>
+  <section class="hero" id="home">
+    <span class="eyebrow">Welcome to my portfolio</span>
+    <h1>Hello, I'm <span>Noor Fatima.</span></h1>
     <p>
-      Artificial Intelligence student at UET Lahore, exploring
-      technology, programming and creative expression. Curious
-      about learning, creating and building new things.
+      An Artificial Intelligence student at UET Lahore,
+      exploring technology, creativity and new ways to learn.
     </p>
-    <a href="#about" class="btn">Explore My Portfolio ↓</a>
-  </div>
-</section>
+  </section>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="container">
-    <div class="eyebrow">GET TO KNOW ME</div>
+  <section id="about">
     <h2 class="section-title">About Me</h2>
     <p class="section-intro">
-      A little introduction about who I am and what inspires me.
+      I'm currently pursuing a Bachelor's degree in Artificial
+      Intelligence at the University of Engineering and Technology,
+      Lahore. I enjoy learning new technologies, developing my
+      programming skills and exploring my creative side.
+      Outside academics, I enjoy painting, photography and video editing.
     </p>
-    <div class="card">
-      <h3>My Introduction</h3>
-      <p>
-        I am Noor Fatima, an undergraduate student pursuing a
-        Bachelor's degree in Artificial Intelligence at the
-        University of Engineering and Technology, Lahore.
-        I am building my foundation in programming, web
-        technologies and computing.
-      </p>
-      <p style="margin-top:14px">
-        Alongside my academic interests, I enjoy photography
-        and video editing. I like capturing everyday moments
-        and exploring creative ways to present ideas.
-        I believe learning is a continuous process, and I am
-        always looking forward to developing new skills.
-      </p>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- EDUCATION -->
-<section id="education">
-  <div class="container">
-    <div class="eyebrow">MY ACADEMIC BACKGROUND</div>
+  <section id="education">
     <h2 class="section-title">Education</h2>
-    <p class="section-intro">
-      The academic journey that has brought me here.
-    </p>
-    <div class="card">
-      <div class="education-item">
-        <h3>Bachelor of Science in Artificial Intelligence</h3>
+    <p class="section-intro">My academic background and learning so far.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>BS Artificial Intelligence</h3>
         <p>University of Engineering and Technology, Lahore</p>
-        <p>Undergraduate Studies · Currently Enrolled</p>
+        <span class="tag">Currently Enrolled</span>
       </div>
-      <div class="education-item">
+
+      <div class="card">
         <h3>Intermediate</h3>
-        <p>Completed · 87%</p>
+        <p>Academic result: 87%</p>
       </div>
-      <div class="education-item">
+
+      <div class="card">
         <h3>Matriculation</h3>
-        <p>Completed · 93%</p>
+        <p>Academic result: 93%</p>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- SKILLS -->
-<section id="skills">
-  <div class="container">
-    <div class="eyebrow">WHAT I CAN DO & WHAT I ENJOY</div>
+  <section id="skills">
     <h2 class="section-title">Skills & Interests</h2>
     <p class="section-intro">
-      A combination of technical knowledge, creative interests
-      and personal strengths that I continue to develop.
-    </p>
-
-    <div class="card">
-      <div class="skill-group">
-        <h3>01. Technical Skills</h3>
-        <div class="skills">
-          <span class="skill">C++ Programming</span>
-          <span class="skill">HTML</span>
-          <span class="skill">CSS</span>
-          <span class="skill">Basic Web Development</span>
-          <span class="skill">MS Office</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <h3>02. Creative Skills</h3>
-        <div class="skills">
-          <span class="skill">Photography</span>
-          <span class="skill">Video Editing</span>
-          <span class="skill">Visual Content Creation</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <h3>03. Personal Skills</h3>
-        <div class="skills">
-          <span class="skill">Problem Solving</span>
-          <span class="skill">Communication</span>
-          <span class="skill">Teamwork</span>
-          <span class="skill">Creativity</span>
-          <span class="skill">Adaptability</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="container">
-    <div class="eyebrow">MY ACADEMIC WORK</div>
-    <h2 class="section-title">Projects</h2>
-    <p class="section-intro">
-      Academic work and practical learning experiences.
+      A combination of technical learning and creative interests.
     </p>
 
     <div class="grid">
+      <div class="card">
+        <h3>Technical Skills</h3>
+        <ul>
+          <li>C++ Programming</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Basic Web Development</li>
+          <li>MS Office</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Creative Interests</h3>
+        <ul>
+          <li>Painting</li>
+          <li>Photography</li>
+          <li>Video Editing</li>
+          <li>Visual Creativity</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Personal Skills</h3>
+        <ul>
+          <li>Problem Solving</li>
+          <li>Communication</li>
+          <li>Teamwork</li>
+          <li>Creativity</li>
+          <li>Adaptability</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects & Academic Work</h2>
+    <p class="section-intro">
+      A few examples of my academic practice and ongoing learning.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Library Portal</h3>
+        <p>
+          A library portal created as a final lab task while
+          learning HTML and CSS. It provided practical experience
+          with basic web page structure and styling.
+        </p>
+        <span class="tag">HTML & CSS · Lab Task</span>
+      </div>
+
       <div class="card">
         <h3>Online Auction and Bidding System</h3>
         <p>
-          An object-oriented programming project in C++
-          based on an online auction concept. The system
-          focuses on listing items, placing bids and
-          identifying the highest bidder.
+          An academic group project currently in progress,
+          focused on applying object-oriented programming
+          concepts in C++.
         </p>
-        <span class="tag">C++</span>
-        <span class="tag">OOP</span>
-        <span class="tag">Academic Project</span>
-      </div>
-
-      <div class="card">
-        <h3>Web Development Practice</h3>
-        <p>
-          First-semester learning and practical experience
-          with the fundamentals of creating and styling
-          web pages using HTML and CSS.
-        </p>
-        <span class="tag">HTML</span>
-        <span class="tag">CSS</span>
-        <span class="tag">Web Basics</span>
+        <span class="tag">C++ · OOP · In Progress</span>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- LEARNING JOURNEY -->
-<section id="journey">
-  <div class="container">
-    <div class="eyebrow">GROWING STEP BY STEP</div>
+  <section id="journey">
     <h2 class="section-title">My Learning Journey</h2>
     <p class="section-intro">
-      Every semester brings new concepts, challenges
-      and opportunities to improve.
+      Every new concept is another step forward.
     </p>
 
-    <div class="grid">
-      <div class="card">
-        <div class="journey-number">01</div>
+    <div class="timeline">
+      <div class="timeline-item">
         <h3>Programming Foundations</h3>
         <p>
-          Learning C++ programming, logical thinking,
-          problem-solving and object-oriented concepts.
+          Learning programming concepts and developing
+          problem-solving skills through C++.
         </p>
       </div>
 
-      <div class="card">
-        <div class="journey-number">02</div>
+      <div class="timeline-item">
         <h3>Exploring Web Technologies</h3>
         <p>
-          Building a foundation in HTML and CSS and
-          understanding how websites are structured
-          and styled.
+          Practising HTML and CSS and learning the basics
+          of web page development.
         </p>
       </div>
 
-      <div class="card">
-        <div class="journey-number">03</div>
+      <div class="timeline-item">
         <h3>Creative Exploration</h3>
         <p>
-          Developing my interest in photography,
-          video editing and visual content creation.
+          Exploring personal interests through painting,
+          photography and video editing.
         </p>
       </div>
 
-      <div class="card">
-        <div class="journey-number">04</div>
+      <div class="timeline-item">
         <h3>Looking Ahead</h3>
         <p>
-          Continuing to explore Artificial Intelligence,
-          software development and emerging technologies.
+          Continuing to learn, improve my skills and explore
+          new opportunities in technology and creativity.
         </p>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- CONTACT -->
-<section id="contact">
-  <div class="container">
-    <div class="eyebrow">LET'S CONNECT</div>
-    <h2 class="section-title">Contact</h2>
-    <p class="section-intro">
-      Thank you for taking the time to explore my portfolio.
-    </p>
-    <div class="card contact-card">
-      <h3>Contact Details</h3>
+  <section id="contact">
+    <div class="contact-card">
+      <h2 class="section-title">Let's Connect & Grow Together</h2>
       <p>
-        I look forward to learning, sharing ideas and
-        connecting with people who are passionate about
-        technology and creativity.Email available on request.
-      </p>
-      <p class="accent" style="margin-top:18px">
-        Noor Fatima.AI Student
+        Always open to learning, sharing ideas and exploring
+        new opportunities.
       </p>
     </div>
-  </div>
-</section>
+  </section>
 
-</main>
-
-<footer>
-  <p>© Noor Fatima . Portfolio</p>
-</footer>
+  <footer>
+    Noor Fatima-portfolio
+  </footer>
 
 </body>
 </html>
